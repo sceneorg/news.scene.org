@@ -36,5 +36,10 @@ $sceneID = (int)$SceneIDuser["user"]["id"];
 
 $_SESSION["userID"] = $sceneID;
 
+if (!!SQLLib::SelectRow(sprintf_esc("SELECT 1 FROM admins WHERE sceneID = %d",$_SESSION["userID"])))
+{
+  SQLLib::UpdateRow("admins",array("name"=>$SceneIDuser["user"]["display_name"]),"sceneID=".(int)$sceneID);
+}
+
 header("Location: ".($_SESSION["__return"] ? $_SESSION["__return"] : ROOT_URL."submit/"));
 ?>
