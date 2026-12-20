@@ -36,6 +36,7 @@
       <li><a href="<?=ROOT_URL?>admin/">Approval queue<?=($c?sprintf("<span class='pendingCount'>%d</span>",$c):"")?></a></li>
       <li><a href="<?=ROOT_URL?>admin/entries/">All items</a></li>
       <li><a href="<?=ROOT_URL?>admin/feeds/">Feeds</a></li>
+      <li><a href="<?=ROOT_URL?>admin/admins/">Admin list</a></li>
     </ul>
 <?php }?>
   </nav>

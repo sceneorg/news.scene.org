@@ -17,6 +17,7 @@ $rewriter->addRules(array(
   "^\/+admin\/?$" => "site_admin.php",
   "^\/+admin\/entries\/?$" => "site_admin_entries.php",
   "^\/+admin\/feeds\/?$" => "site_admin_feeds.php",
+  "^\/+admin\/admins\/?$" => "site_admin_admins.php",
 ));
 $rewriter->rewrite();
 ?>
